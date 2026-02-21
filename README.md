@@ -1,0 +1,1 @@
+# music-festival-vendor-registry
